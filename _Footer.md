@@ -28,10 +28,14 @@ Additional Things to add (V1.3):
 
 Additional Things to add (V1.4):
 - Add more federation member species
+- add Federaton-cardassian border wars events at start of the game
+- Add Flagships for other playable empires
+
 
 ------------------------------------------------------
 ---------- THESE THINGS ARE NOT MAP RELATED ----------
 ------------------------------------------------------
 
-Event update:
 - Add more events & Anomalies to expand variety (as the events and anamalies would feel repetitive because of map size)
+- add flagship customization event chains for all empires
+- 
