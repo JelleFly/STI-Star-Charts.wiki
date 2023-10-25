@@ -4,7 +4,7 @@ Mod functionality & Features for the initial release / only the initial idea (V1
 - Add canon starsystems for Federation
 - Add canon starsystems for Romulans
 - Add canon starsystems for Cardassians
-- Add Nebulas to the map
+- Add Nebulas to the map (as a starsystem)
 - rebalance economy of majors so their economic strenght is suitable for their new size.
 - Add ferengi as a country, add the two ingame trading stations to their territory.
 
