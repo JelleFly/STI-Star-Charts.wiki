@@ -38,4 +38,4 @@ Additional Things to add (V1.4):
 
 - Add more events & Anomalies to expand variety (as the events and anamalies would feel repetitive because of map size)
 - add flagship customization event chains for all empires
-- 
+- Acamerian "Gatherers" raiders, quest line to pacify them. 
