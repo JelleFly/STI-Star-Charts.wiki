@@ -27,10 +27,7 @@ Additional Things to add (V1.3):
 
 
 Additional Things to add (V1.4):
-- (Idea) Add wormhole to (small) part of the gamma quadrant
-- Add dominion/ small area of dominion space with their subjects
-- Add subspecies for romulans and andorians (Aenar and Remans, should these not be in the game already)
-- Add Midgame crisis (Dominion)
+- Add more federation member species
 
 ------------------------------------------------------
 ---------- THESE THINGS ARE NOT MAP RELATED ----------
